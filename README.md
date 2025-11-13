@@ -1,0 +1,1 @@
+This project focuses on detecting fraudulent credit card transactions using machine learning preprocessing techniques and a deep-learning neural network classifier. It evaluates multiple activation functions and optimizers to compare model performance and visualizes accuracy and loss trends.
